@@ -1,0 +1,9 @@
+services:
+  knowledge_system:
+    build:
+      context: knowledge_system
+      dockerfile: knowledge_system.Dockerfile
+    image: taillesstanuki/little_arventure_knowledge_system:1.0.0
+    container_name: little_arventure_knowledge_system
+    env_file: knowledge_system/.env
+    network_mode: host
